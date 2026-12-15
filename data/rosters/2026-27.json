@@ -5,7 +5,9 @@
   "2026-10-20",
   "2026-11-03",
   "2026-11-17",
-  "2026-11-30"
+  "2026-12-01",
+  "2026-12-15",
+  "2026-12-15"
  ],
  "teams": {
   "Atlanta Hawks": {
@@ -62,6 +64,8 @@
     "1629008": "Michael Porter Jr.",
     "1629021": "Moritz Wagner",
     "1629611": "Terance Mann",
+    "1629673": "Jordan Poole",
+    "1630530": "Trey Murphy III",
     "1630549": "Day'Ron Sharpe",
     "1631165": "Keon Ellis",
     "1631169": "Josh Minott",
@@ -117,6 +121,7 @@
     "1631115": "Orlando Robinson",
     "1631159": "Leonard Miller",
     "1641722": "Jordan Hawkins",
+    "1641809": "Drew Peterson",
     "1641824": "Matas Buzelis",
     "1642855": "Noa Essengue",
     "1643410": "Caleb Wilson",
@@ -437,9 +442,12 @@
    "players": {
     "201599": "DeAndre Jordan",
     "1627749": "Dejounte Murray",
+    "1629008": "Michael Porter Jr.",
+    "1629611": "Terance Mann",
     "1629627": "Zion Williamson",
     "1629673": "Jordan Poole",
     "1630180": "Saddiq Bey",
+    "1630224": "Jalen Green",
     "1630529": "Herbert Jones",
     "1630530": "Trey Murphy III",
     "1630570": "Trendon Watford",
@@ -510,6 +518,7 @@
     "1628975": "Jevon Carter",
     "1628976": "Wendell Carter Jr.",
     "1629048": "Goga Bitadze",
+    "1629645": "Kevin Porter Jr.",
     "1630217": "Desmond Bane",
     "1630532": "Franz Wagner",
     "1630591": "Jalen Suggs",
@@ -550,6 +559,7 @@
    "name": "Phoenix Suns",
    "players": {
     "1626164": "Devin Booker",
+    "1627749": "Dejounte Murray",
     "1628379": "Luke Kennard",
     "1628415": "Dillon Brooks",
     "1628970": "Miles Bridges",
@@ -673,6 +683,7 @@
     "1629006": "Josh Okogie",
     "1629637": "Jaxson Hayes",
     "1630182": "Josh Green",
+    "1630560": "Cam Thomas",
     "1631127": "Harrison Ingram",
     "1641718": "Keyonte George",
     "1641723": "Kobe Bufkin",
@@ -703,6 +714,7 @@
     "1642267": "Bub Carrington",
     "1642273": "Kyshawn George",
     "1642364": "Jamir Watkins",
+    "1642578": "John Ukomadu",
     "1642848": "Tre Johnson",
     "1642860": "Will Riley",
     "1643407": "AJ Dybantsa",
